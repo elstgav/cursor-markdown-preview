@@ -1,0 +1,18 @@
+/**
+ * The [`markdown.styles` setting](https://code.visualstudio.com/docs/languages/markdown#_using-your-own-css)
+ * is dumb and won’t load absolute file URLs. I wanted a single local file for all Markdown previews.
+ * But it does support URLs! So hosting this on GitHub instead and loading through JSDelivr so it has
+ * the correct MIME type and no iframe restrictions:
+ *
+ * https://cdn.jsdelivr.net/gh/elstgav/cursor-markdown-preview@main/markdown-preview.css
+ */
+
+body {
+  width: 100%;
+  background: rgb(13 17 23);
+
+  & > * {
+    max-width: 80ch;
+    margin: 0 auto;
+  }
+}
